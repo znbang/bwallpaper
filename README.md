@@ -10,6 +10,16 @@ A lightweight native desktop app for daily wallpapers, built with Go and [NSGo](
 - **System Tray & Auto Update**: Runs quietly in the system tray, checks periodically for daily updates, and supports launching at login.
 - **Local Cache Management**: Caches downloaded images locally with one-click cache clearing.
 
+## Install (Windows)
+
+Using [Scoop](https://scoop.sh):
+
+```sh
+scoop install https://github.com/znbang/bwallpaper/releases/latest/download/bwallpaper.json
+```
+
+Or download the zip archive from [GitHub Releases](https://github.com/znbang/bwallpaper/releases/latest).
+
 ## Requirements
 
 - Go `1.27+`
