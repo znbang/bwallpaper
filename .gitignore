@@ -1,0 +1,21 @@
+# NSGo generated & build outputs
+.nsgo/
+dist/
+zz_nsgo_*.go
+
+# Go build & test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
