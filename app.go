@@ -496,21 +496,11 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 					Gap:            12,
 				},
 				Children: []core.Node{
-					core.View{
-						Style: core.Style{Gap: 2},
-						Children: []core.Node{
-							core.Text{
-								Content: "bWallpaper",
-								Style:   core.Style{FontSize: 22, FontWeight: core.FontWeightBold, Color: colors.Text()},
-							},
-							core.Text{
-								ContentFunc: func() string {
-									s := ctrl.settings.Get()
-									return fmt.Sprintf("地區：%s · 解析度：%s", s.Market, s.Resolution)
-								},
-								Style: core.Style{FontSize: 12, Color: colors.Muted()},
-							},
+					core.Text{
+						ContentFunc: func() string {
+							return fmt.Sprintf("解析度：%s", ctrl.settings.Get().Resolution)
 						},
+						Style: core.Style{FontSize: 12, Color: colors.Muted()},
 					},
 					core.View{
 						Style: core.Style{Direction: core.Row, AlignItems: core.AlignCenter, Gap: 6},
@@ -543,12 +533,6 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 						},
 					},
 				},
-			},
-
-			// Market selector row
-			core.View{
-				Style:    core.Style{Direction: core.Row, Wrap: core.Wrap, AlignItems: core.AlignCenter, Gap: 6},
-				Children: marketButtons,
 			},
 
 			// Main preview card
@@ -717,6 +701,12 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 						Style:   core.Style{FontSize: 12, Color: colors.Muted()},
 					},
 				}, historyButtons...),
+			},
+
+			// Market selector row
+			core.View{
+				Style:    core.Style{Direction: core.Row, Wrap: core.Wrap, AlignItems: core.AlignCenter, Gap: 6},
+				Children: marketButtons,
 			},
 
 			// Bottom settings & status bar
