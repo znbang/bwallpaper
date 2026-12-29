@@ -24,3 +24,4 @@ build:
   # true opens the output directory after building.
   open: false
   targets: [windows_x64]
+  installers: false

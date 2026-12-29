@@ -2,10 +2,10 @@
 .PHONY: build release dev test vet check clean
 
 build:
-	go tool nsgo build -target windows_x64 -installers=false
+	go tool nsgo build -target windows_x64
 
 release:
-	go tool nsgo build -target windows_x64
+	go tool nsgo build -target windows_x64 -installers=true
 
 dev:
 	go tool nsgo dev
