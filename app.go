@@ -479,7 +479,7 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 	return core.View{
 		Style: core.Style{
 			FlexGrow:   1,
-			FlexShrink: 1,
+			FlexShrink: core.Shrink(1),
 			Padding:    core.All(20),
 			PaddingEnv: core.EnvAll(core.EnvSafeArea),
 			Gap:        14,
@@ -555,7 +555,7 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 			core.View{
 				Style: core.Style{
 					FlexGrow:     1,
-					FlexShrink:   1,
+					FlexShrink:   core.Shrink(1),
 					Background:   colors.Surface(),
 					CornerRadius: 12,
 					BorderWidth:  1,
@@ -567,7 +567,7 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 					core.View{
 						Style: core.Style{
 							FlexGrow:       1,
-							FlexShrink:     1,
+							FlexShrink:     core.Shrink(1),
 							MinHeight:      core.Pt(240),
 							CornerRadius:   8,
 							Background:     colors.Inset(),
@@ -631,7 +631,7 @@ func renderMainView(cx *core.Scope, ctrl *wallpaperController) core.Node {
 						},
 						Children: []core.Node{
 							core.View{
-								Style: core.Style{FlexGrow: 1, FlexShrink: 1, Gap: 4},
+								Style: core.Style{FlexGrow: 1, FlexShrink: core.Shrink(1), Gap: 4},
 								Children: []core.Node{
 									core.Show{
 										When: func() bool {
